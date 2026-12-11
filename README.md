@@ -1,0 +1,3 @@
+The purpose of this repository is to serve as central respository of terraform IaC modules that Solution Engineers experiment and play around with to understand deployment patterns, bottlenecks and custom configurations that our clients are experiencing. 
+
+Long term goal of this repository is to eventually host production grade modules that meet the requirements of our clients who operated in strictly regulated industries. 
